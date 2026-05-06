@@ -1,0 +1,8 @@
+[Rang 0] Traitement fichier : systeme_test.phl
+[DEBUG] Mdp : 123456, i : 1, Hash calcule : e10adc3949ba59abbe56e057f20f883e
+[DEBUG] Mdp : 123456, i : 4, Hash calcule : e486bde2cbea5925dfda3aba0cfcb21d
+[Rang 0] Valeur i trouve : 1 pour le mdp 123456
+Temps pour trouver i : 0.006198 secondes
+[Rang 0] mdp administrateur trouve : 123456
+Temps pour trouver mdp admin : 0.005199 secondes
+Temps total : 0.013864 secondes

@@ -1,0 +1,48 @@
+# Répertoires à ignorer
+build/
+[Bb]uild*/
+[Ee]nv/
+[Ee]nv*/
+.vscode/
+.idea/
+*.user
+*.suo
+*.ncb
+
+# Fichiers de compilation
+*.o
+*.so
+*.a
+*.lib
+*.dll
+*.exe
+*.out
+*.app
+
+# Fichiers CUDA spécifiques
+*.cubin
+*.ptx
+*.fatbin
+
+# Fichiers Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Environnements virtuels Python
+.env/
+.venv/
+env/
+Env/
+venv/
+VENV/
+env.bak/
+venv.bak/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Proxy</title>
+</head>
+<body>
+    <h1>Configuration du Proxy</h1>
+    <form method="POST">
+        <label for="motcle">Ajouter un mot-cle a bloquer :</label>
+        <input type="text" id="motcle" name="motcle">
+        <button type="submit">Ajouter</button>
+    </form>
+    <h2>Mots-cles bloques :</h2>
+    <ul>
+        {% for motcle in config.block_motcle %}
+            <li>{{ motcle }}</li>
+        {% endfor %}
+    </ul>
+    <h2>Extensions bloques :</h2>
+    <ul>
+        {% for ext in config.block_extension %}
+            <li>{{ ext }}</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>

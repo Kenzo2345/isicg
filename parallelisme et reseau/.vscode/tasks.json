@@ -1,0 +1,24 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+      {
+        "label": "Build MPI Program",
+        "type": "shell",
+        "command": "mpicc",
+        "args": [
+          "-fopenmp",
+          "-o",
+          "brute_force",
+          "main.c",
+          "md5.c",
+          "-lm"
+        ],
+        "group": {
+          "kind": "build",
+          "isDefault": true
+        },
+        "problemMatcher": ["$gcc"]
+      }
+    ]
+  }
+  

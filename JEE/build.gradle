@@ -1,0 +1,51 @@
+plugins {
+    id 'java'
+    id 'io.quarkus' version '3.10.1'
+}
+
+repositories {
+    mavenLocal()
+    mavenCentral()
+}
+
+dependencies {
+    // BOM Quarkus EN UNE SEULE FOIS (3.10.1)
+    implementation enforcedPlatform("io.quarkus.platform:quarkus-bom:3.10.1")
+
+
+    implementation "io.quarkus:quarkus-resteasy-reactive"
+    implementation "io.quarkus:quarkus-resteasy-reactive-jackson"
+    implementation "io.quarkus:quarkus-rest-client"
+    implementation "io.quarkus:quarkus-rest-client-jackson"
+    // Hibernate ORM + H2
+
+    implementation "io.quarkus:quarkus-hibernate-orm"
+    implementation "io.quarkus:quarkus-jdbc-h2"
+
+    // Injection de dépendances CDI
+    implementation "io.quarkus:quarkus-arc"
+
+    // Tests
+    testImplementation "io.quarkus:quarkus-junit5"
+    testImplementation "io.rest-assured:rest-assured"
+}
+
+group 'com.example'
+version '1.0-SNAPSHOT'
+java {
+    sourceCompatibility = JavaVersion.VERSION_17
+    targetCompatibility = JavaVersion.VERSION_17
+}
+
+test {
+    systemProperty "java.util.logging.manager", "org.jboss.logmanager.LogManager"
+}
+
+compileJava {
+    options.encoding = 'UTF-8'
+    options.compilerArgs << '-parameters'
+}
+
+compileTestJava {
+    options.encoding = 'UTF-8'
+}
